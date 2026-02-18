@@ -1,0 +1,32 @@
+# Models
+*.bin
+*.h5
+model_backups/
+
+# Virtual Environments
+venv/
+env/
+.env
+.venv/
+.conda/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit
+.streamlit/
+
+# Archives
+*.rar
+*.zip
+*.tar.gz
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
