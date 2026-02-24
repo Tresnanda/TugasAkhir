@@ -25,7 +25,7 @@ pip install -r requirements.txt
 2. Pastikan file model tersedia:
 - `cnn_absa_direct_vectors_filters_300 (2).keras`
 - `cnn_sent_direct_vectors_filters_100.keras`  
-- `custom_fasttext_model.bin`
+- `custom_fasttext_model.bin` [Download dari Google Drive](https://drive.google.com/file/d/1zCt2CJ1B8GZp3bqQQpiaYYJbeX8wTG86/view?usp=sharing)
 - `label_encoder_absa_vector.pkl`
 
 ## Menjalankan Aplikasi
